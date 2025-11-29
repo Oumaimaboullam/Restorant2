@@ -1,0 +1,55 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "reservations": "Reservations",
+    "cart": "Cart",
+    "about": "About"
+  },
+  "hero": {
+    "title": "Experience Fine Dining in 3D",
+    "subtitle": "Explore our exquisite menu with interactive 3D models",
+    "cta": "View Menu",
+    "reserve": "Make a Reservation"
+  },
+  "menu": {
+    "title": "Our Menu",
+    "appetizers": "Appetizers",
+    "mains": "Main Courses",
+    "desserts": "Desserts",
+    "drinks": "Drinks",
+    "addToCart": "Add to Cart",
+    "view3D": "View in 3D"
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "total": "Total",
+    "checkout": "Proceed to Checkout",
+    "remove": "Remove",
+    "quantity": "Quantity"
+  },
+  "reservation": {
+    "title": "Make a Reservation",
+    "name": "Full Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "date": "Date",
+    "time": "Time",
+    "guests": "Number of Guests",
+    "submit": "Book Now",
+    "success": "Reservation confirmed!"
+  },
+  "payment": {
+    "title": "Payment",
+    "cardNumber": "Card Number",
+    "expiry": "Expiry Date",
+    "cvv": "CVV",
+    "pay": "Pay Now",
+    "success": "Payment successful!"
+  },
+  "theme": {
+    "light": "Light Mode",
+    "dark": "Dark Mode"
+  }
+}

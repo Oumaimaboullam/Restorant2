@@ -1,0 +1,55 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "menu": "Menu",
+    "reservations": "Réservations",
+    "cart": "Panier",
+    "about": "À propos"
+  },
+  "hero": {
+    "title": "Découvrez la Gastronomie en 3D",
+    "subtitle": "Explorez notre menu exquis avec des modèles 3D interactifs",
+    "cta": "Voir le Menu",
+    "reserve": "Faire une Réservation"
+  },
+  "menu": {
+    "title": "Notre Menu",
+    "appetizers": "Entrées",
+    "mains": "Plats Principaux",
+    "desserts": "Desserts",
+    "drinks": "Boissons",
+    "addToCart": "Ajouter au Panier",
+    "view3D": "Voir en 3D"
+  },
+  "cart": {
+    "title": "Votre Panier",
+    "empty": "Votre panier est vide",
+    "total": "Total",
+    "checkout": "Passer à la Caisse",
+    "remove": "Retirer",
+    "quantity": "Quantité"
+  },
+  "reservation": {
+    "title": "Faire une Réservation",
+    "name": "Nom Complet",
+    "email": "Email",
+    "phone": "Numéro de Téléphone",
+    "date": "Date",
+    "time": "Heure",
+    "guests": "Nombre d'Invités",
+    "submit": "Réserver Maintenant",
+    "success": "Réservation confirmée!"
+  },
+  "payment": {
+    "title": "Paiement",
+    "cardNumber": "Numéro de Carte",
+    "expiry": "Date d'Expiration",
+    "cvv": "CVV",
+    "pay": "Payer Maintenant",
+    "success": "Paiement réussi!"
+  },
+  "theme": {
+    "light": "Mode Clair",
+    "dark": "Mode Sombre"
+  }
+}
